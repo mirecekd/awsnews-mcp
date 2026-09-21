@@ -4,7 +4,7 @@ MCP server pro práci s AWS Blog a News články z [api.aws-news.com](https://ap
 
 <div align="center">
   
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/mirecekdg)
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/mirecekd)
 
 </div>
 
